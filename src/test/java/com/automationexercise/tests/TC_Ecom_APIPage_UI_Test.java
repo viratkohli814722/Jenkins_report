@@ -30,7 +30,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC01 ----------
     @Test
     public void TC01_VerifyLogo() {
-        ExtentTest test = extent.createTest("Verify Logo on API Testing page");
+         test = extent.createTest("Verify Logo on API Testing page");
         try {
             validateElement(apiPage.isAPITestingPageOpened(), 
                 "API Testing page is opened", 
@@ -51,7 +51,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC02 ----------
     @Test
     public void TC02_VerifyHomeButton() {
-        ExtentTest test = extent.createTest("Verify Home button visibility");
+         test = extent.createTest("Verify Home button visibility");
         try {
             validateElement(apiPage.isAPITestingPageOpened(), 
                 "API Testing page is opened", 
@@ -72,7 +72,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC03 ----------
     @Test
     public void TC03_VerifyProductsButton() {
-        ExtentTest test = extent.createTest("Verify Products button visibility");
+         test = extent.createTest("Verify Products button visibility");
         try {
             validateElement(apiPage.isAPITestingPageOpened(), 
                 "API Testing page is opened", 
@@ -93,7 +93,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC04 ----------
     @Test
     public void TC04_VerifyCartButton() {
-        ExtentTest test = extent.createTest("Verify Cart button visibility");
+         test = extent.createTest("Verify Cart button visibility");
         try {
             validateElement(apiPage.isAPITestingPageOpened(), 
                 "API Testing page is opened", 
@@ -114,7 +114,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC05 ----------
     @Test
     public void TC05_VerifySignupLoginButton() {
-        ExtentTest test = extent.createTest("Verify Signup/Login button visibility");
+        test = extent.createTest("Verify Signup/Login button visibility");
         try {
             validateElement(apiPage.isAPITestingPageOpened(), 
                 "API Testing page is opened", 
@@ -135,7 +135,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC06 ----------
     @Test
     public void TC06_VerifyTestCasesButton() {
-        ExtentTest test = extent.createTest("Verify Test Cases button");
+        test = extent.createTest("Verify Test Cases button");
         try {
             validateElement(apiPage.isTestCasesButtonDisplayed(), 
                 "Test Cases button is displayed", 
@@ -151,7 +151,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC08 ----------
     @Test
     public void TC08_VerifyVideoTutorialsLink() {
-        ExtentTest test = extent.createTest("Verify Video Tutorials link");
+         test = extent.createTest("Verify Video Tutorials link");
         try {
             validateElement(apiPage.isVideoTutorialsDisplayed(), 
                 "Video Tutorials link is displayed", 
@@ -167,7 +167,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC09 ----------
     @Test
     public void TC09_VerifyContactUsButton() {
-        ExtentTest test = extent.createTest("Verify Contact Us button");
+        test = extent.createTest("Verify Contact Us button");
         try {
             validateElement(apiPage.isContactUsDisplayed(), 
                 "Contact Us button is displayed", 
@@ -183,7 +183,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC10 ----------
     @Test
     public void TC10_VerifyScrollbar() {
-        ExtentTest test = extent.createTest("Verify Scrollbar visibility");
+         test = extent.createTest("Verify Scrollbar visibility");
         try {
             validateElement(apiPage.isScrollBarPresent(), 
                 "Scrollbar is displayed", 
@@ -199,7 +199,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC12 ----------
     @Test
     public void TC12_VerifyAllAPIsSection() {
-        ExtentTest test = extent.createTest("Verify All APIs section");
+         test = extent.createTest("Verify All APIs section");
         try {
             validateElement(apiPage.isAllAPIsDisplayed(), 
                 "All APIs section is displayed", 
@@ -215,7 +215,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC13 ----------
     @Test
     public void TC13_VerifyNumberOfAPIs() {
-        ExtentTest test = extent.createTest("Verify number of APIs");
+        test = extent.createTest("Verify number of APIs");
         try {
             int apiCount = apiPage.getNumberOfAPIs();
             if (apiCount > 0) {
@@ -233,7 +233,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC15 ----------
     @Test
     public void TC15_VerifyFeedbackForUs() {
-        ExtentTest test = extent.createTest("Verify Feedback for us section");
+         test = extent.createTest("Verify Feedback for us section");
         try {
             validateElement(apiPage.isFeedbackForUsDisplayed(), 
                 "Feedback for us is displayed", 
@@ -249,7 +249,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC16 ----------
     @Test
     public void TC16_VerifyFeedbackLink() {
-        ExtentTest test = extent.createTest("Verify Feedback link");
+         test = extent.createTest("Verify Feedback link");
         try {
             validateElement(apiPage.isFeedbackLinkDisplayed(), 
                 "Feedback link is displayed", 
@@ -265,7 +265,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC17 ----------
     @Test
     public void TC17_VerifyScrollUpButton() {
-        ExtentTest test = extent.createTest("Verify Scroll Up button");
+         test = extent.createTest("Verify Scroll Up button");
         try {
             validateElement(apiPage.isScrollUpDisplayed(), 
                 "Scroll Up button is displayed", 
@@ -281,7 +281,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC18 ----------
     @Test
     public void TC18_VerifySubscriptionSection() {
-        ExtentTest test = extent.createTest("Verify Subscription section");
+         test = extent.createTest("Verify Subscription section");
         try {
             validateElement(apiPage.isSubscriptionDisplayed(), 
                 "Subscription section is displayed", 
@@ -297,7 +297,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC19 ----------
     @Test
     public void TC19_VerifySubscriptionInputBox() {
-        ExtentTest test = extent.createTest("Verify Subscription input box");
+         test = extent.createTest("Verify Subscription input box");
         try {
             validateElement(apiPage.isSubscriptionInputBoxDisplayed(), 
                 "Subscription input box is displayed", 
@@ -313,7 +313,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC20 ----------
     @Test
     public void TC20_VerifySubscriptionArrow() {
-        ExtentTest test = extent.createTest("Verify Side Arrow for subscription");
+         test = extent.createTest("Verify Side Arrow for subscription");
         try {
             validateElement(apiPage.isSideArrowDisplayed(), 
                 "Side Arrow is displayed in subscription section", 
@@ -329,7 +329,7 @@ public class TC_Ecom_APIPage_UI_Test extends BaseTest {
     // ---------- TC21 ----------
     @Test
     public void TC21_VerifyCopyright() {
-        ExtentTest test = extent.createTest("Verify Copyright");
+        test = extent.createTest("Verify Copyright");
         try {
             validateElement(apiPage.isCopyRightDisplayed(), 
                 "Copyright text is displayed", 

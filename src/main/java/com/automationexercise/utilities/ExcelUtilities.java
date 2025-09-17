@@ -1,7 +1,5 @@
 package com.automationexercise.utilities;
 
-
-
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -33,7 +31,7 @@ public class ExcelUtilities {
 
                 for (int i = 1; i < colCount; i++) {
                     Cell cell = row.getCell(i);
-                    rowData[i - 1] = getCellValue(cell);
+                    rowData[i - 1] = getCellValueAsString(cell);
                 }
 
                 dataList.add(rowData);
@@ -47,23 +45,23 @@ public class ExcelUtilities {
         return dataList.toArray(dataArray);
     }
 
-    private static String getCellValue(Cell cell) {
+    private static String getCellValueAsString(Cell cell) {
         if (cell == null) return "";
         switch (cell.getCellType()) {
             case STRING:
                 return cell.getStringCellValue().trim();
             case NUMERIC:
-                if (DateUtil.isCellDateFormatted(cell)) {
-                    return cell.getDateCellValue().toString(); // if date, convert to string
+                double val = cell.getNumericCellValue();
+                if (val == Math.floor(val)) {
+                    // integer value → drop .0
+                    return String.valueOf((long) val);
                 } else {
-                    return String.valueOf((long) cell.getNumericCellValue()); // convert number to string
+                    return String.valueOf(val);
                 }
             case BOOLEAN:
                 return String.valueOf(cell.getBooleanCellValue());
             case FORMULA:
                 return cell.getCellFormula();
-            case BLANK:
-                return "";
             default:
                 return "";
         }

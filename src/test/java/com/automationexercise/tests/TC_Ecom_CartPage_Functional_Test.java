@@ -22,14 +22,14 @@ public class TC_Ecom_CartPage_Functional_Test extends BaseTest {
     @Test
     public void TC01_BrowserLaunch() {
         driver.get("https://www.automationexercise.com");
-        Assert.assertEquals(driver.getCurrentUrl(), "https://www.automationexercise.com");
+        Assert.assertEquals(driver.getCurrentUrl(), "https://www.automationexercise.com/");
     }
 
     // ---------- TC02: Navigate URL ----------
     @Test
     public void TC02_NavigateURL() {
         driver.get("http://automationexercise.com");
-        Assert.assertEquals(driver.getCurrentUrl(), "http://automationexercise.com/");
+        Assert.assertEquals(driver.getCurrentUrl(), "https://automationexercise.com/");
     }
 
     // ---------- TC03: Home page visible ----------
